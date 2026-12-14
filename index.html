@@ -132,12 +132,30 @@
       .small{font-size:12.5px;color:var(--ink2)}
       .countline{font-size:13px;color:var(--ink2);margin:8px 2px}
       footer{margin-top:36px;font-size:12.5px;color:var(--ink3)}
+    
+      .nav{font-size:13px;margin:10px 0 2px}.nav a{color:var(--blue);text-decoration:none;margin-right:14px}.nav a.cur{color:var(--ink);font-weight:700}
+      .pblock{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;box-shadow:var(--shadow)}
+      .pblock.flag{border-left:4px solid var(--red)}
+      .ptwrap{overflow-x:auto}
+      .ptable{border-collapse:collapse;width:100%}
+      .ptable th,.ptable td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+      .ptable th{font-size:12.5px;color:var(--ink2);border-bottom:2px solid var(--line)}
+      .ptable th:first-child,.ptable td:first-child{text-align:left}
+      .ptable tr.tot td,.ov tr.tot td{background:var(--card2);font-weight:700}
+      .ptable .per,.ov .per{font-weight:600}
+      .ov th:first-child,.ov td:first-child{text-align:left}
+      .pfoot{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+      .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+      .chip{font-size:12.5px;background:var(--chip);border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums}
+      .chip.up{color:var(--green)}.chip.down{color:var(--red)}
+      .noteline{font-size:13px;color:var(--ink2);margin-top:10px}
     </style>
   </head>
   <body>
   <div class="wrap">
     <h1>11月产品转化分析</h1>
     <p class="sub">Cynosure Hair · 2026年11月1日 – 11月30日 · 上半月（11.1–11.15）与下半月（11.16–11.30）对比 · 数据来源：GA4 产品业绩报表 + Shopify 按产品ID净售出报表</p>
+    <div class="nav"><a class="cur">11月整月</a><a href="2026-11-22-12-05/">11.22–12.05周报</a><a href="2026-11-29-12-12/">11.29–12.12周报</a></div>
 
     <div class="method">
       <b>口径说明：</b>GA 报表已按<b>产品ID</b>汇总（<span class="num">shopify_US_产品ID_变体ID</span> 中的变体ID已合并去掉，共 462 个条目）；Shopify 的 <b>Total Sales / Orders</b> 已按产品ID对照补入每个时间段。
@@ -148,22 +166,26 @@
     <section class="sec">
       <div class="sec-head"><h2>两期总览</h2><span class="note">产品口径不含赠品 / 附加服务；销售额与订单为 Shopify 全口径</span></div>
       <div class="card pad" style="padding-top:6px;padding-bottom:6px">
-        <table class="ov">
-          <thead><tr><th>指标</th><th>11.1 – 11.15</th><th>11.16 – 11.30</th><th>变化</th></tr></thead>
+<div class="ptwrap"><table class="ov">
+          <thead><tr><th>时间范围</th><th>产品数</th><th>查看</th><th>加购</th><th>已购买</th><th>产品转化率</th><th>总销售额</th><th>订单数</th><th>净售出件数</th><th>均单</th></tr></thead>
           <tbody>
-            <tr><td>有数据的产品数（不含赠品/服务）</td><td class="num">448</td><td class="num">454</td><td class="num flat">+6（下半月新增产品）</td></tr>
-            <tr><td>查看过的商品数（产品）</td><td class="num">34,432</td><td class="num">37,821</td><td class="num up">+9.8%</td></tr>
-            <tr><td>加入购物车（产品）</td><td class="num">5,601</td><td class="num">6,254</td><td class="num up">+11.7%</td></tr>
-            <tr><td>已购买商品数（产品，GA）</td><td class="num">253</td><td class="num">282</td><td class="num up">+11.5%</td></tr>
-            <tr><td>产品转化率</td><td class="num big">0.73%</td><td class="num big">0.75%</td><td class="num flat">+0.01 个百分点，基本持平</td></tr>
-            <tr><td>Shopify 总销售额（店铺总计）</td><td class="num">$43,476.18</td><td class="num">$49,309.05</td><td class="num up">$92,785.23（+13%）</td></tr>
-            <tr><td>Shopify 订单数（店铺总计）</td><td class="num">238</td><td class="num">251</td><td class="num up">489（+5%）</td></tr>
-            <tr><td>Shopify 净售出件数</td><td class="num">586</td><td class="num">788</td><td class="num up">1,374（+34%）</td></tr>
-            <tr><td>平均订单价值</td><td class="num">$198.26</td><td class="num">$207.82</td><td class="num up">$189.74（+5%）</td></tr>
-            <tr><td>未分摊退款/调整</td><td class="num">−$3,712.01</td><td class="num">−$2,851.08</td><td class="num">−$6,563.09</td></tr>
-            <tr><td>其中：产品订单（剔除赠品/服务）</td><td class="num">252</td><td class="num">284</td><td class="num up">+12.7%</td></tr>
+            <tr><td class="per">11.1 – 11.15</td><td class="num">448</td><td class="num">34,432</td><td class="num">5,601</td><td class="num">253</td><td class="num big">0.73%</td><td class="num">$43,476.18</td><td class="num">238</td><td class="num">586</td><td class="num">$198.26</td></tr>
+            <tr><td class="per">11.16 – 11.30</td><td class="num">454</td><td class="num">37,821</td><td class="num">6,254</td><td class="num">282</td><td class="num big">0.75%</td><td class="num">$49,309.05</td><td class="num">251</td><td class="num">788</td><td class="num">$207.82</td></tr>
+            <tr class="tot"><td class="per">整月合计</td><td class="num">454</td><td class="num">72,253</td><td class="num">11,855</td><td class="num">535</td><td class="num big">0.74%</td><td class="num">$92,785.23</td><td class="num">489</td><td class="num">1,374</td><td class="num">$189.74</td></tr>
           </tbody>
-        </table>
+        </table></div>
+        <div class="chips">
+          <span class="chip">转化率 0.73% → 0.75%（基本持平）→</span>
+          <span class="chip up">查看 +9.8% ↑</span>
+          <span class="chip up">加购 +11.7% ↑</span>
+          <span class="chip up">已购买 +11.5% ↑</span>
+          <span class="chip up">销售额 +13% ↑</span>
+          <span class="chip up">订单 +5% ↑</span>
+          <span class="chip up">件数 +34% ↑</span>
+          <span class="chip up">均单 +5% ↑</span>
+          <span class="chip">产品数 +6（下半月新增）</span>
+        </div>
+        <div class="noteline">未分摊退款/调整：上半月 −$3,712.01 · 下半月 −$2,851.08 · 整月 −$6,563.09；其中产品订单（剔除赠品/服务）上半月 252 · 下半月 284（+12.7%）。</div>
       </div>
       <p class="small" style="margin:10px 2px 0"><b>订单数和总销售额以 Shopify 店铺汇总为准</b>：分产品表的 Orders 列不能跨产品加总——一个订单含多个产品时每个产品各计 1 单，所以分产品 Orders 合计（529 / 738 单）不是真实订单数；真实订单数上半月 238 单、下半月 251 单（+5%），总销售额 $43,476.18 / $49,309.05（+13%），净售出 586 / 788 件（+34%），均单 $198.26 / $207.82（+5%）。分产品 Total Sales 合计扣掉未分摊退款/调整后，与店铺总计完全一致（$47,188.19 − $3,712.01 = $43,476.18；$52,160.13 − $2,851.08 = $49,309.05）。两套数据可交叉验证：产品订单（Shopify）252 / 284 与 GA 已购买 253 / 282 几乎一致，合并结果可信。</p>
 
@@ -195,17 +217,8 @@
         <div class="stat red"><div class="v num">45 个</div><div class="l">整月零成交，却合计带来 6,844 次查看</div></div>
         <div class="stat"><div class="v num">约 195 件</div><div class="l">这批产品若只达到 1% 的及格线，应有约 366 件购买，实际只有 171 件的差距</div></div>
       </div>
-      <p class="small" style="margin:12px 2px">下表为其中流量最大的 20 个（按整月查看量排序）。诊断标签的看法：这批产品整体加购率 15.3%，和全店平均 16.4% 接近——<b>多数不是没人想要，而是加购之后没买成</b>，优先排查价格、优惠门槛、库存/缺货变体与结账环节；只有加购率明显偏低的，才是产品页本身的问题。完整名单在下方总表点「低转化标记」筛选查看。</p>
-      <div class="tablewrap flagwrap">
-        <table class="ftable">
-          <thead><tr>
-            <th style="text-align:left">产品（按整月查看量排序）</th><th class="r">整月查看</th><th class="r">加购率</th><th class="r">整月购买</th><th class="r">整月转化率</th>
-            <th class="r">上半月转化率</th><th class="r">下半月转化率</th><th class="r">Shopify 整月销售额</th><th style="text-align:left">诊断</th>
-          </tr></thead>
-          <tbody id="flagBody"></tbody>
-        </table>
-      </div>
-      <div class="fcards" id="flagCards"></div>
+      <p class="small" style="margin:12px 2px">下面是其中流量最大的 20 个（按整月查看量排序，每个产品竖排对比上下半月）。诊断标签的看法：这批产品整体加购率 15.3%，和全店平均 16.4% 接近——<b>多数不是没人想要，而是加购之后没买成</b>，优先排查价格、优惠门槛、库存/缺货变体与结账环节；只有加购率明显偏低的，才是产品页本身的问题。完整名单在下方总表点「低转化标记」筛选查看。</p>
+      <div id="flagBlocks"></div>
       <button class="chipbtn" id="gotoFlag" type="button">在总表中查看全部 305 个低转化产品 →</button>
     </section>
 
@@ -229,7 +242,7 @@
 
     <!-- ===== 完整总表 ===== -->
     <section class="sec">
-      <div class="sec-head"><h2>完整对比总表</h2><span class="note">462 个条目（产品 454 + 赠品/服务 8）· GA 按产品ID汇总变体 + Shopify Total Sales / Orders 已按ID补入 · 默认按产品ID顺序排列</span></div>
+      <div class="sec-head"><h2>完整对比总表</h2><span class="note">462 个条目（产品 454 + 赠品/服务 8）· GA 按产品ID汇总变体 + Shopify Total Sales / Orders 已按ID补入 · 每个产品竖排对比上下半月与整月 · 默认按产品ID顺序排列</span></div>
       <div class="controls">
         <input type="search" id="q" placeholder="搜索产品名或产品ID…" aria-label="搜索产品名或产品ID" />
         <select id="sortSel" aria-label="排序方式">
@@ -252,25 +265,7 @@
         <button class="chipbtn" data-f="new" type="button">下半月新增 8</button>
       </div>
       <p class="countline" id="countLine"></p>
-      <div class="tablewrap mainwrap">
-        <table class="mtable">
-          <thead>
-            <tr>
-              <th rowspan="2" style="text-align:left;min-width:230px">产品</th>
-              <th class="grp" colspan="4">11.1 – 11.15</th>
-              <th class="grp" colspan="4">11.16 – 11.30</th>
-              <th class="grp" colspan="4">整月合计</th>
-            </tr>
-            <tr>
-              <th>查看</th><th>购买</th><th>转化率</th><th>销售额 / 订单</th>
-              <th>查看</th><th>购买</th><th>转化率</th><th>销售额 / 订单</th>
-              <th>查看</th><th>购买</th><th>转化率</th><th>销售额 / 订单</th>
-            </tr>
-          </thead>
-          <tbody id="mainBody"></tbody>
-        </table>
-      </div>
-      <div class="mcards" id="mainCards"></div>
+      <div id="mainBlocks"></div>
     </section>
 
     <!-- ===== 结论 ===== -->
@@ -322,23 +317,31 @@ function diagnose(r){
   if(atcR<8) return ['加购意愿低','d-amber'];
   return ['转化偏低','d-gray'];
 }
+/* ---- vertical product blocks ---- */
+function vblock(r, diag){
+  function row(per, p){
+    if(!p) return '<tr><td class="per">'+per+'</td><td colspan="6" style="text-align:left;color:var(--ink2)">该期无数据</td></tr>';
+    var c=conv(p), cls=(c!=null&&Math.round(c*100)/100<1&&!r.v)?'convbad':'';
+    var atcR=p[0]? p[1]/p[0]*100 : 0;
+    return '<tr><td class="per">'+per+'</td><td>'+fmt(p[0])+'</td><td>'+fmt(p[3])+'</td><td class="'+cls+'">'+pct(c)+'</td><td>'+atcR.toFixed(1)+'%</td><td>'+money(p[5])+'</td><td>'+fmt(p[6])+'</td></tr>';
+  }
+  var v=tot(r,0), a=tot(r,1), pu=tot(r,3), tc=tConv(r);
+  var atcRT=v? a/v*100 : 0;
+  var totRow='<tr class="tot"><td class="per">整月合计</td><td>'+fmt(v)+'</td><td>'+fmt(pu)+'</td><td class="'+((tc!=null&&Math.round(tc*100)/100<1&&!r.v)?'convbad':'')+'">'+pct(tc)+'</td><td>'+atcRT.toFixed(1)+'%</td><td>'+money(tSales(r))+'</td><td>'+fmt(tOrders(r))+'</td></tr>';
+  var ca=conv(r.a), cb=conv(r.b), chips='';
+  if(ca!=null&&cb!=null){ var d=cb-ca; chips+='<span class="chip '+(d>0?'up':(d<0?'down':''))+'">转化率 '+pct(ca)+' → '+pct(cb)+'（'+(d>0?'+':'')+d.toFixed(2)+'pp） '+(d>0?'↑':(d<0?'↓':'→'))+'</span>'; }
+  if(r.a&&r.b){ var dv=r.b[0]-r.a[0]; chips+='<span class="chip">查看 '+((dv>0)?'+':'')+fmt(dv)+' '+(dv>0?'↑':(dv<0?'↓':'→'))+'</span>'; var dp=r.b[3]-r.a[3]; chips+='<span class="chip '+(dp>0?'up':(dp<0?'down':''))+'">已购买 '+((dp>0)?'+':'')+fmt(dp)+' '+(dp>0?'↑':(dp<0?'↓':'→'))+'</span>'; }
+  if(diag) chips+='<span class="diag '+diag[1]+'">'+diag[0]+'</span>';
+  return '<div class="pblock'+(isFlag(r)?' flag':'')+'"><div class="pname">'+esc(r.n)+badges(r)+'</div><div class="pid">ID '+r.id+' · 整月转化率 <b>'+pct(tc)+'</b>（查看 '+fmt(v)+' / 购买 '+fmt(pu)+'）</div>'
+    +'<div class="ptwrap"><table class="ptable"><thead><tr><th>时间范围</th><th>查看</th><th>已购买</th><th>转化率</th><th>加购率</th><th>销售额</th><th>订单</th></tr></thead><tbody>'
+    +row('11.1 – 11.15', r.a)+row('11.16 – 11.30', r.b)+totRow
+    +'</tbody></table></div><div class="pfoot">'+chips+'</div></div>';
+}
 /* ---- flagged top 20 ---- */
 (function(){
   var list = DATA.filter(function(r){ return isFlag(r) && tot(r,0)>=100; })
                  .sort(function(x,y){ return tot(y,0)-tot(x,0); }).slice(0,20);
-  var tb=document.getElementById('flagBody'), fc=document.getElementById('flagCards'), h='', ch='';
-  list.forEach(function(r){
-    var v=tot(r,0), a=tot(r,1), p=tot(r,3), atcR=v?a/v*100:0, d=diagnose(r);
-    h+='<tr><td><div class="pname">'+esc(r.n)+'</div><div class="pid">ID '+r.id+'</div></td>'
-      +'<td class="r">'+fmt(v)+'</td><td class="r">'+atcR.toFixed(1)+'%</td><td class="r">'+fmt(p)+'</td>'
-      +'<td class="r convbad">'+pct(tConv(r))+'</td><td class="r">'+pct(conv(r.a))+'</td><td class="r">'+pct(conv(r.b))+'</td>'
-      +'<td class="r">'+money(tSales(r))+'</td><td><span class="diag '+d[1]+'">'+d[0]+'</span></td></tr>';
-    ch+='<div class="mcard flagged"><div class="pname">'+esc(r.n)+'</div><div class="pid">ID '+r.id+'</div>'
-      +'<div class="mgrid"><div class="mbox"><div class="mt">整月</div><div class="mv">查看 '+fmt(v)+' · 加购率 '+atcR.toFixed(1)+'%<br>购买 '+fmt(p)+' · 转化率 <b style="color:var(--red)">'+pct(tConv(r))+'</b><br>销售额 '+money(tSales(r))+'</div></div>'
-      +'<div class="mbox"><div class="mt">分时段转化率</div><div class="mv">上半月 '+pct(conv(r.a))+'<br>下半月 '+pct(conv(r.b))+'</div></div></div>'
-      +'<div class="mfoot"><span class="diag '+d[1]+'">'+d[0]+'</span></div></div>';
-  });
-  tb.innerHTML=h; fc.innerHTML=ch;
+  document.getElementById('flagBlocks').innerHTML = list.map(function(r){ return vblock(r, diagnose(r)); }).join('');
 })();
 /* ---- movers ---- */
 (function(){
@@ -376,12 +379,6 @@ function passFilter(r){
   if(curFilter==='new') return !r.a && !!r.b;
   return true;
 }
-function periodCells(p){
-  if(!p) return '<td class="r">—</td><td class="r">—</td><td class="r">—</td><td class="r">—</td>';
-  var c=conv(p), cls=(c!=null&&Math.round(c*100)/100<1)?' convbad':'';
-  var so = p[5]==null? '—' : money(p[5])+' / '+fmt(p[6]);
-  return '<td class="r">'+fmt(p[0])+'</td><td class="r">'+fmt(p[3])+'</td><td class="r'+cls+'">'+pct(c)+'</td><td class="r">'+so+'</td>';
-}
 function render(){
   var q=document.getElementById('q').value.trim().toLowerCase();
   var sort=document.getElementById('sortSel').value;
@@ -399,24 +396,7 @@ function render(){
     return x.id<y.id? -1 : 1;
   });
   document.getElementById('countLine').textContent='当前显示 '+list.length+' 个产品';
-  var h='', ch='';
-  list.forEach(function(r){
-    var tc=tConv(r), ts=tSales(r), to=tOrders(r);
-    var so = ts==null? '—' : money(ts)+' / '+fmt(to);
-    h+='<tr'+(isFlag(r)?' class="rowflag"':'')+'><td><div class="pname">'+esc(r.n)+badges(r)+'</div><div class="pid">ID '+r.id+'</div></td>'
-      + periodCells(r.a) + periodCells(r.b)
-      + '<td class="r">'+fmt(tot(r,0))+'</td><td class="r">'+fmt(tot(r,3))+'</td><td class="r'+((tc!=null&&Math.round(tc*100)/100<1&&!r.v)?' convbad':'')+'">'+pct(tc)+'</td><td class="r">'+so+'</td></tr>';
-    function box(t,p){
-      if(!p) return '<div class="mbox"><div class="mt">'+t+'</div><div class="mv">无数据</div></div>';
-      var c=conv(p);
-      return '<div class="mbox"><div class="mt">'+t+'</div><div class="mv">查看 '+fmt(p[0])+' · 购买 '+fmt(p[3])+'<br>转化率 '+pct(c)+(p[5]==null?'<br>无销售记录':'<br>'+money(p[5])+' / '+fmt(p[6])+' 单')+'</div></div>';
-    }
-    ch+='<div class="mcard'+(isFlag(r)?' flagged':'')+'"><div class="pname">'+esc(r.n)+badges(r)+'</div><div class="pid">ID '+r.id+'</div>'
-      +'<div class="mgrid">'+box('11.1 – 11.15', r.a)+box('11.16 – 11.30', r.b)+'</div>'
-      +'<div class="mfoot"><span>整月查看 '+fmt(tot(r,0))+'</span><span>购买 '+fmt(tot(r,3))+'</span><span>转化率 <b>'+pct(tc)+'</b></span><span>销售额 '+money(ts)+'</span></div></div>';
-  });
-  document.getElementById('mainBody').innerHTML=h;
-  document.getElementById('mainCards').innerHTML=ch;
+  document.getElementById('mainBlocks').innerHTML = list.map(function(r){ return vblock(r, isFlag(r)? diagnose(r) : null); }).join('');
 }
 document.getElementById('q').addEventListener('input', render);
 document.getElementById('sortSel').addEventListener('change', render);
